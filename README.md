@@ -1,9 +1,9 @@
 # text-game-engine
 
 Standalone Python package for running the Zork runtime extracted from
-[bghira/discord-tron-master](https://github.com/bghira/discord-tron-master), with a built-in SQL persistence layer.
+[faithokonkwor/discord-tron-master](https://github.com/faithokonkwor/discord-tron-master), with a built-in SQL persistence layer.
 
-If you're looking for the webUI, that's in [bghira/text-game-webui](https://github.com/bghira/text-game-webui), which relies on this engine.
+If you're looking for the webUI, that's in [faithokonkwor/text-game-webui](https://github.com/faithokonkwor/text-game-webui), which relies on this engine.
 
 ## Features
 
@@ -19,7 +19,7 @@ If you're looking for the webUI, that's in [bghira/text-game-webui](https://gith
 ## Install
 
 ```bash
-git clone https://github.com/bghira/text-game-engine
+git clone https://github.com/faithokonkwor/text-game-engine
 cd text-game-engine
 pip install -e .
 ```
